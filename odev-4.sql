@@ -1,0 +1,5 @@
+-- birinci örnek: SELECT DISTINCT replacement_cost FROM film
+-- ikinci örnek: SELECT COUNT(DISTINCT replacement_cost) FROM film
+-- üçüncü örnek: SELECT COUNT(*) FROM film WHERE title LIKE 'T%' AND rating = 'G'
+-- dördüncü örnek: SELECT COUNT(*) FROM country WHERE country LIKE'_____'
+-- beşinci örnek: SELECT COUNT(*) FROM city WHERE city ILIKE '%r'
