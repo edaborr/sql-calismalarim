@@ -1,0 +1,4 @@
+-- birinci örnek: SELECT * FROM country WHERE country LIKE 'A%a'
+-- ikinci örnek: SELECT country FROM country WHERE country LIKE '%n' AND LENGTH(country) >= 6;
+-- üçüncü örnek: SELECT title FROM film WHERE title ILIKE '%t%t%t%t%';
+-- dördüncü örnek: SELECT * FROM film WHERE title LIKE 'T%' AND length >= 90 AND rental_rate = 2.99
