@@ -1,0 +1,4 @@
+-- birinci örnek: SELECT AVG (rental_rate)FROM film;
+-- ikinci örnek: SELECT COUNT(*) FROM film WHERE title LIKE 'C%';
+-- üçüncü örnek: SELECT MAX (length) FROM film WHERE rental_rate=0.99;
+-- dördüncü örnek: SELECT DISTINCT(replacement_cost) FROM film WHERE length>150
